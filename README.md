@@ -48,7 +48,7 @@ ria = {
 | | |
 |---|---|
 | 📄 **3 papers accepted** | **WYA** at EDGEI 2026 (Springer LNNS, Scopus-indexed) · **FairFaceGuard** at IMPACT 2026 (Springer ICT series) · **HydroDrive-DQN** at MARC 2027 (SRHU University, Dehradun) |
-| 📤 **3 papers awaiting decision** | TryOn (ComSIA 2027) · VisualGuard (ICIPCN 2027) · Velaris (ICDSI 2027) |
+| 📤 **3 papers awaiting decision** | TryOn (ComSIA 2027) · VisualGuard (SANKALP 2027) · Velaris (socpros 2027) |
 | 📜 **IP** | WYA IDF accepted · TryOn and Greywater patent drafts submitted |
 | 🚢 **Shipped** | Production AWS stack (EC2 · S3 · CloudFront · SageMaker) with CI/CD and automated tests |
 
@@ -216,7 +216,7 @@ An AI-powered jewellery design tool that turns text, sketches or inspiration pho
 | [ **FairFaceGuard:** An Observational Fairness Audit and a Negative Result on Counterfactual Skin-Tone Control in Deepfake Detection](https://github.com/ria0304/FairFaceGuard) | **IMPACT 2026** · Springer ICT series · BIT Mesra · Paper ID 427 · 4–5 Dec 2026 · [Website](https://impact.bitmsra.ac.in/) | ✅ Accepted · Camera-ready submitted |
 | [ **HydroDrive-DQN:** A Deep Reinforcement Learning Framework for Co-Optimizing Fuel-Cell Electric Vehicle Energy Management and Resilient Hydrogen Supply Chains](https://github.com/ria0304/HydroDrive-DQN) | **MARC 2027** · SRHU University, Dehradun · Paper ID 280 · 21–22 Jan 2027 · [Website](https://marc2027.srhu.edu.in/) | ✅ Accepted · Camera-ready pending |
 | [ **TryOn:** Decoupling Fast Outfit Composition from Photorealistic Garment Rendering](https://github.com/ria0304/TryOn) | **ComSIA 2027** · Springer LNNS (Scopus-indexed) · University of Delhi & Silicon University · Paper ID 817 · 5–6 Mar 2027 · [Website](https://comsia.in/) | 📤 Submitted |
-| [ **VisualGuard** — Evidence-Guided Decoding for Reducing Object Hallucination in LVLMs](https://github.com/ria0304/VisualGuard-LVLM) | **ICIPCN 2027** · 21–23 Jan 2027 · [Website](https://icipcn.com/2027/) | 📤 Submitted |
+| [ **VisualGuard** — Evidence-Guided Decoding for Reducing Object Hallucination in LVLMs](https://github.com/ria0304/VisualGuard-LVLM) | **SANKALP 2027** · 21–23 Jan 2027 · [Website](https://sankalp.iiitm.ac.in/) | 📤 Submitted |
 | [ **Velaris** — From Inspiration to Jewellery Design](https://github.com/ria0304/Velaris-From-Inspiration-to-Jewellery-Design) | *socpros2027* · Paper ID 107 · 5-7 March 2027 · [Website](https://socpros2027.iitr.ac.in/) | 📤 Submitted |
 | [ **WYA — What's Your Aesthetic:** Journal Extension](https://github.com/ria0304/WYA-Whats-Your-Aesthetic) | *The Computer Journal*, OUP | 🚧 In progress |
 | [ **Temporal Evaluation of Graph-Based and Tabular Learning for Illicit Bitcoin Transaction Detection](https://github.com/ria0304/Bitcoin-Transaction-Fraud-Detection-) | *The Computer Journal*, OUP | 🚧 In progress |
