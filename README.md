@@ -14,7 +14,7 @@
 
 ![Papers Accepted](https://img.shields.io/badge/Papers_Accepted-3-2ea44f?style=flat-square)
 ![Papers Submitted](https://img.shields.io/badge/Papers_Submitted-6-8957e5?style=flat-square)
-![IDF Accepted](https://img.shields.io/badge/IDF_Accepted-1-f0b429?style=flat-square)
+![IDF Accepted](https://img.shields.io/badge/IDF_Accepted-2-f0b429?style=flat-square)
 ![IDF Submitted](https://img.shields.io/badge/IDF_Submitted-3-f0b429?style=flat-square)
 ![Open to](https://img.shields.io/badge/Seeking-Summer_2027_Internships-3B82F6?style=flat-square)
 
@@ -32,7 +32,7 @@ ria = {
     "accepted":           ["WYA @ EDGEI 2026 (Springer LNNS)",
                            "FairFaceGuard @ IMPACT 2026 (Springer ICT)",
                            "HydroDrive-DQN @ MARC 2027"],
-    "ip":                 ["WYA — IDF Accepted (Manipal University Jaipur, 2026)"],
+    "ip":                 ["WYA — IDF Accepted (Manipal University Jaipur, 2026)" ,Greywater-IDF Accepted(Manipal University Jaipur 2026)]],
     "interests":          ["Full-Stack Dev", "Machine Learning", "Graph ML",
                            "Generative AI", "Fairness & Causal ML", "Reinforcement Learning", "Research"],
     "stack":              ["Python", "TypeScript", "React", "FastAPI", "PyTorch", "AWS"],
@@ -49,7 +49,7 @@ ria = {
 |---|---|
 | 📄 **3 papers accepted** | **WYA** at EDGEI 2026 (Springer LNNS, Scopus-indexed) · **FairFaceGuard** at IMPACT 2026 (Springer ICT series) · **HydroDrive-DQN** at MARC 2027 (SRHU University, Dehradun) |
 | 📤 **3 papers awaiting decision** | TryOn (ComSIA 2027) · VisualGuard (SANKALP 2027) · Velaris (socpros 2027) |
-| 📜 **IP** | WYA IDF accepted · TryOn and Greywater patent drafts submitted |
+| 📜 **IP** | WYA and Greywater IDF accepted · TryOn patent drafts submitted |
 | 🚢 **Shipped** | Production AWS stack (EC2 · S3 · CloudFront · SageMaker) with CI/CD and automated tests |
 
 ---
