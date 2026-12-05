@@ -33,7 +33,7 @@ ria = {
                            "FairFaceGuard @ IMPACT 2026 (Springer ICT)",
                            "HydroDrive-DQN @ MARC 2027"],
     "ip":                 ["WYA — IDF Accepted (Manipal University Jaipur, 2026)" ,
-                           Greywater-IDF Accepted(Manipal University Jaipur 2026)]],
+                           "Greywater-IDF Accepted(Manipal University Jaipur 2026)"]],
     "interests":          ["Full-Stack Dev", "Machine Learning", "Graph ML",
                            "Generative AI", "Fairness & Causal ML", "Reinforcement Learning", "Research"],
     "stack":              ["Python", "TypeScript", "React", "FastAPI", "PyTorch", "AWS"],
