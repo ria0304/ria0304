@@ -31,7 +31,7 @@ ria = {
     "shipped":            ["WYA", "Luna", "TryOn"],
     "accepted":           ["WYA @ EDGEI 2026 (Springer LNNS)",
                            "FairFaceGuard @ IMPACT 2026 (Springer ICT)",
-                           "HydroDrive-DQN @ MARC 2027"],
+                           "HydroDrive-DQN @ MARC 2027(springer)"],
     "ip":                 ["WYA — IDF Accepted (Manipal University Jaipur, 2026)" ,
                            "Greywater-IDF Accepted(Manipal University Jaipur 2026)"]],
     "interests":          ["Full-Stack Dev", "Machine Learning", "Graph ML",
