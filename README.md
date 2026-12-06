@@ -15,7 +15,7 @@
 ![Papers Accepted](https://img.shields.io/badge/Papers_Accepted-3-2ea44f?style=flat-square)
 ![Papers Submitted](https://img.shields.io/badge/Papers_Submitted-6-8957e5?style=flat-square)
 ![IDF Accepted](https://img.shields.io/badge/IDF_Accepted-2-f0b429?style=flat-square)
-![IDF Submitted](https://img.shields.io/badge/IDF_Submitted-3-f0b429?style=flat-square)
+![IDF Submitted](https://img.shields.io/badge/IDF_Submitted-4-f0b429?style=flat-square)
 ![Open to](https://img.shields.io/badge/Seeking-Summer_2027_Internships-3B82F6?style=flat-square)
 
 </div>
@@ -227,8 +227,9 @@ An AI-powered jewellery design tool that turns text, sketches or inspiration pho
 | Title | Type | Ref. No. | Status |
 |-------|------|----------|--------|
 | **WYA — What's Your Aesthetic: AI-Powered Personal Styling and Wardrobe Optimization** | Invention Disclosure Form | TEMP/E-1/134770/2026-DEL | ✅ IDF Accepted · fee paid, filing in process |
-| **TryOn — Adaptive Warping Method for Garment Fitting on Virtual Mannequins** | Inventure Disclosure Form | — | 📝 Draft submitted |
+| **TryOn — Adaptive Warping Method for Garment Fitting on Virtual Mannequins** | Inventure Disclosure Form | — | 📝 IDF submitted |
 | **Greywater** | Inventory Disclosure Form| — | ✅ IDF Accepted fee paid filing in process|
+|**Velaris**|patent draft| - |patent draft|
 
 > Co-inventor with Mitakshi Sinha · Manipal University Jaipur, 2026
 
