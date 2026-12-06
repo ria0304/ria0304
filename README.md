@@ -281,12 +281,12 @@ An AI-powered jewellery design tool that turns text, sketches or inspiration pho
 
 ## 🌱 Currently
 
-- 🏆 **Three papers accepted:** WYA at EDGEI 2026, FairFaceGuard at IMPACT 2026 and HydroDrive-DQN at MARC 2027 (MARC camera-ready in progress) · 📜 WYA IDF accepted at Manipal University Jaipur
+- 🏆 **Three papers accepted:** WYA at EDGEI 2026, FairFaceGuard at IMPACT 2026 and HydroDrive-DQN at MARC 2027 (MARC camera-ready in progress) ·
+- 📜 WYA and greywater IDF accepted at Manipal University Jaipur
 - 📤 Papers awaiting decision: **TryOn**, **VisualGuard**, **Velaris**
 - 🚧 Writing up the **Bitcoin GNN** and **WYA** journal papers (*The Computer Journal*, OUP)
-- 💎 Building  **PaperPilot** · 
-- 🎯 Deepening ML: GNNs, causal fairness, LVLM decoding, reinforcement learning
-- 🌐 Exploring backend architecture, API design & cloud infrastructure
+- 💎 Building  **ORVYNE** · 
+  
 
 ---
 
