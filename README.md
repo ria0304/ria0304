@@ -228,8 +228,8 @@ An AI-powered jewellery design tool that turns text, sketches or inspiration pho
 |-------|------|----------|--------|
 | **WYA — What's Your Aesthetic: AI-Powered Personal Styling and Wardrobe Optimization** | Invention Disclosure Form | TEMP/E-1/134770/2026-DEL | ✅ IDF Accepted · fee paid, filing in process |
 | **TryOn — Adaptive Warping Method for Garment Fitting on Virtual Mannequins** | Inventure Disclosure Form | — | 📝 IDF submitted |
-| **Greywater** | Inventory Disclosure Form| — | ✅ IDF Accepted fee paid filing in process|
-|**Velaris**|patent draft| - |patent draft|
+| **Greywater** | Inventory Disclosure Form| — | ✅ IDF Accepted · fee paid, filing in process|
+|**Velaris**|patent draft| — | 📝  patent draft|
 
 > Co-inventor with Mitakshi Sinha · Manipal University Jaipur, 2026
 
