@@ -27,17 +27,17 @@
 ```python
 ria = {
     "studying":           "CS & Data Science @ MUJ (3rd year, 2024–2028)",
-    "currently_building": [ "ORVYNE" ,"Batisse"],
+    "currently_building": [ "ORVYNE" ],
     "shipped":            ["WYA", "Luna", "TryOn"],
     "accepted":           ["WYA @ EDGEI 2026 (Springer LNNS)",
                            "FairFaceGuard @ IMPACT 2026 (Springer ICT)",
                            "HydroDrive-DQN @ MARC 2027(springer)"],
     "ip":                 ["WYA — IDF Accepted (Manipal University Jaipur, 2026)" ,
-                           "Greywater-IDF Accepted(Manipal University Jaipur 2026)"]],
+                           "Greywater-IDF Accepted(Manipal University Jaipur 2026)"],
     "interests":          ["Full-Stack Dev", "Machine Learning", "Graph ML",
                            "Generative AI", "Fairness & Causal ML", "Reinforcement Learning", "Research"],
     "stack":              ["Python", "TypeScript", "React", "FastAPI", "PyTorch", "AWS"],
-    "looking_for":        "Summer 2027 internships — SWE · ML · Data Science (remote / India)",
+    "looking_for":        "Summer 2027 internships — SWE · ML · Data Science ",
     "fun_fact":           "I build apps to solve problems I actually have"
 }
 ```
