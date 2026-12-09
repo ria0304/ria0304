@@ -31,9 +31,9 @@ ria = {
     "shipped":            ["WYA", "Luna", "TryOn"],
     "accepted":           ["WYA @ EDGEI 2026 (Springer LNNS)",
                            "FairFaceGuard @ IMPACT 2026 (Springer ICT)",
-                           "HydroDrive-DQN @ MARC 2027(springer)"],
-    "ip":                 ["WYA — IDF Accepted (Manipal University Jaipur, 2026)" ,
-                           "Greywater-IDF Accepted(Manipal University Jaipur 2026)"],
+                           "HydroDrive-DQN @ MARC 2027 (Springer)"],
+    "ip":                 ["WYA — Patent application published, 4 Dec 2026 (Manipal University Jaipur)",
+                           "Greywater — IDF Accepted (Manipal University Jaipur, 2026)"],
     "interests":          ["Full-Stack Dev", "Machine Learning", "Graph ML",
                            "Generative AI", "Fairness & Causal ML", "Reinforcement Learning", "Research"],
     "stack":              ["Python", "TypeScript", "React", "FastAPI", "PyTorch", "AWS"],
@@ -49,8 +49,8 @@ ria = {
 | | |
 |---|---|
 | 📄 **3 papers accepted** | **WYA** at EDGEI 2026 (Springer LNNS, Scopus-indexed) · **FairFaceGuard** at IMPACT 2026 (Springer ICT series) · **HydroDrive-DQN** at MARC 2027 (SRHU University, Dehradun) |
-| 📤 **3 papers awaiting decision** | TryOn (ComSIA 2027) · VisualGuard (SANKALP 2027) · Velaris (socpros 2027) |
-| 📜 **IP** | WYA and Greywater IDF accepted · TryOn IDF submitted  .Velaris patent draft submitted |
+| 📤 **3 papers awaiting decision** | TryOn (ComSIA 2027) · VisualGuard (SANKALP 2027) · Velaris (SOCPROS 2027) |
+| 📜 **IP** | WYA patent application published (No. 202611124004 A) · Greywater IDF accepted · TryOn IDF submitted · Velaris patent draft submitted |
 | 🚢 **Shipped** | Production AWS stack (EC2 · S3 · CloudFront · SageMaker) with CI/CD and automated tests |
 
 ---
@@ -61,7 +61,7 @@ ria = {
 
 > *Ever felt like your style exists but you just can't name it?*
 
-🏆 **Paper accepted at EDGEI 2026** (camera-ready submitted) &nbsp;·&nbsp; 📜 **IDF Accepted** · Manipal University Jaipur, 2026
+🏆 **Paper accepted at EDGEI 2026** (camera-ready submitted) &nbsp;·&nbsp; 📜 **Patent application published** (No. 202611124004 A, 4 Dec 2026) · Manipal University Jaipur
 
 **WYA** is a full-stack AI wardrobe intelligence platform. Upload garments and a two-tier pipeline (AWS SageMaker FashionCLIP + a local fabric classifier) auto-tags category, colour, fabric and pattern. A Style DNA quiz builds your aesthetic profile, then drives outfit matching, wardrobe gap analysis and sustainability scoring.
 
@@ -147,7 +147,7 @@ A research pipeline that audits a deepfake detector across skin-tone groups. Fac
 
 > *One framework for how a fuel-cell car spends its power and how the hydrogen network behind it is sized.*
 
-🏆 **Paper accepted at MARC 2027** · SRHU University, Dehradun · Paper ID 280 · 21–22 Jan 2027 (camera-ready pending)
+🏆 **Paper accepted at MARC 2027** · SRHU University, Dehradun · Paper ID 280 · 21–22 Jan 2027 (camera-ready submitted)
 
 A resilience-aware pipeline that couples fuel-cell EV energy management with hydrogen supply-chain planning. NSGA-II sets system-level priorities, a from-scratch NumPy DQN splits power between fuel cell and battery using live hydrogen and renewable context, a genetic algorithm sizes the supply chain, and a 10,000-scenario Monte Carlo run stress-tests demand satisfaction. Benchmarked against rule-based, thermostat, standard-DQN and MILP-style baselines across WLTP, NEDC, US06 and UDDS cycles.
 
@@ -214,24 +214,24 @@ An AI-powered jewellery design tool that turns text, sketches or inspiration pho
 | Paper | Venue | Status |
 |-------|-------|--------|
 | [ **WYA — From Pixels to Wardrobe:** A Deep Learning and Computer Vision Pipeline for Automated Garment Analysis](https://github.com/ria0304/WYA-Whats-Your-Aesthetic) | **EDGEI 2026** · Springer LNNS (Scopus-indexed) · Paper ID 379 · 11–12 Dec 2026 · [Website](https://edgei.org/) | ✅ Accepted · Camera-ready submitted |
-| [ **FairFaceGuard:** An Observational Fairness Audit and a Negative Result on Counterfactual Skin-Tone Control in Deepfake Detection](https://github.com/ria0304/FairFaceGuard) | **IMPACT 2026** · Springer ICT series · BIT Mesra · Paper ID 427 · 4–5 Dec 2026 · [Website](https://impact.bitmsra.ac.in/) | ✅ Accepted · Camera-ready submitted .Presentation done|
-| [ **HydroDrive-DQN:** A Deep Reinforcement Learning Framework for Co-Optimizing Fuel-Cell Electric Vehicle Energy Management and Resilient Hydrogen Supply Chains](https://github.com/ria0304/HydroDrive-DQN) | **MARC 2027** · SRHU University, Dehradun · Paper ID 280 · 21–22 Jan 2027 · [Website](https://marc2027.srhu.edu.in/) | ✅ Accepted · Camera-ready Submitted |
+| [ **FairFaceGuard:** An Observational Fairness Audit and a Negative Result on Counterfactual Skin-Tone Control in Deepfake Detection](https://github.com/ria0304/FairFaceGuard) | **IMPACT 2026** · Springer ICT series · BIT Mesra · Paper ID 427 · 4–5 Dec 2026 · [Website](https://impact.bitmesra.ac.in/) | ✅ Accepted · Camera-ready submitted · Presentation done |
+| [ **HydroDrive-DQN:** A Deep Reinforcement Learning Framework for Co-Optimizing Fuel-Cell Electric Vehicle Energy Management and Resilient Hydrogen Supply Chains](https://github.com/ria0304/HydroDrive-DQN) | **MARC 2027** · SRHU University, Dehradun · Paper ID 280 · 21–22 Jan 2027 · [Website](https://marc2027.srhu.edu.in/) | ✅ Accepted · Camera-ready submitted |
 | [ **TryOn:** Decoupling Fast Outfit Composition from Photorealistic Garment Rendering](https://github.com/ria0304/TryOn) | **ComSIA 2027** · Springer LNNS (Scopus-indexed) · University of Delhi & Silicon University · Paper ID 817 · 5–6 Mar 2027 · [Website](https://comsia.in/) | 📤 Submitted |
 | [ **VisualGuard** — Evidence-Guided Decoding for Reducing Object Hallucination in LVLMs](https://github.com/ria0304/VisualGuard-LVLM) | **SANKALP 2027** · 21–23 Jan 2027 · [Website](https://sankalp.iiitm.ac.in/) | 📤 Submitted |
-| [ **Velaris** — From Inspiration to Jewellery Design](https://github.com/ria0304/Velaris-From-Inspiration-to-Jewellery-Design) | *socpros2027* · Paper ID 107 · 5-7 March 2027 · [Website](https://socpros2027.iitr.ac.in/) | 📤 Submitted |
+| [ **Velaris** — From Inspiration to Jewellery Design](https://github.com/ria0304/Velaris-From-Inspiration-to-Jewellery-Design) | *SOCPROS 2027* · Paper ID 107 · 5–7 Mar 2027 · [Website](https://socpros2027.iitr.ac.in/) | 📤 Submitted |
 | [ **WYA — What's Your Aesthetic:** Journal Extension](https://github.com/ria0304/WYA-Whats-Your-Aesthetic) | *The Computer Journal*, OUP | 🚧 In progress |
-| [ **Temporal Evaluation of Graph-Based and Tabular Learning for Illicit Bitcoin Transaction Detection](https://github.com/ria0304/Bitcoin-Transaction-Fraud-Detection-) | *The Computer Journal*, OUP | 🚧 In progress |
+| [ **Temporal Evaluation of Graph-Based and Tabular Learning for Illicit Bitcoin Transaction Detection**](https://github.com/ria0304/Bitcoin-Transaction-Fraud-Detection-) | *The Computer Journal*, OUP | 🚧 In progress |
 
 ### 📜 Intellectual Property
 
 | Title | Type | Ref. No. | Status |
 |-------|------|----------|--------|
-| **WYA — What's Your Aesthetic: AI-Powered Personal Styling and Wardrobe Optimization** | Invention Disclosure Form | TEMP/E-1/134770/2026-DEL | ✅ IDF Accepted · fee paid, filing in process |
-| **TryOn — Adaptive Warping Method for Garment Fitting on Virtual Mannequins** | Inventure Disclosure Form | — | 📝 IDF submitted |
-| **Greywater** | Inventory Disclosure Form| — | ✅ IDF Accepted · fee paid, filing in process|
-|**Velaris**|patent draft| — | 📝  patent draft|
+| **WYA — What's Your Aesthetic: AI-Powered Personal Styling and Wardrobe Optimization** | Patent Application | 202611124004 A · Filed 16 Oct 2026 | ✅ Published 4 Dec 2026 · Patent Office Journal No. 49/2026 |
+| **TryOn — Adaptive Warping Method for Garment Fitting on Virtual Mannequins** | Invention Disclosure Form | — | 📝 IDF submitted |
+| **Greywater** | Invention Disclosure Form | — | ✅ IDF Accepted · fee paid, filing in process |
+| **Velaris** | Patent draft | — | 📝 Draft submitted |
 
-> Co-inventor with Mitakshi Sinha · Manipal University Jaipur, 2026
+> Applicant: Manipal University Jaipur, 2026 · Co-inventor with Mitakshi Sinha on all entries; WYA also lists Dr. Jeyakrishnan Venugopal.
 
 ---
 
@@ -281,12 +281,11 @@ An AI-powered jewellery design tool that turns text, sketches or inspiration pho
 
 ## 🌱 Currently
 
-- 🏆 **Three papers accepted:** WYA at EDGEI 2026, FairFaceGuard at IMPACT 2026 and HydroDrive-DQN at MARC 2027 (MARC camera-ready in progress) ·
-- 📜 WYA and greywater IDF accepted at Manipal University Jaipur
+- 🏆 **Three papers accepted:** WYA at EDGEI 2026, FairFaceGuard at IMPACT 2026 and HydroDrive-DQN at MARC 2027
+- 📜 WYA patent application published (4 Dec 2026) · Greywater IDF accepted at Manipal University Jaipur
 - 📤 Papers awaiting decision: **TryOn**, **VisualGuard**, **Velaris**
 - 🚧 Writing up the **Bitcoin GNN** and **WYA** journal papers (*The Computer Journal*, OUP)
-- 💎 Building  **ORVYNE** · 
-  
+- 💎 Building **ORVYNE**
 
 ---
 
