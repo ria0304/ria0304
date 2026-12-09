@@ -226,7 +226,7 @@ An AI-powered jewellery design tool that turns text, sketches or inspiration pho
 
 | Title | Type | Ref. No. | Status |
 |-------|------|----------|--------|
-| **WYA — What's Your Aesthetic: AI-Powered Personal Styling and Wardrobe Optimization** | Patent Application | 202611124004 A · Filed 16 Oct 2026 | ✅ Published 4 Dec 2026 · Patent Office Journal No. 49/2026 |
+| **WYA — What's Your Aesthetic: AI-Powered Personal Styling and Wardrobe Optimization** | Patent Application | 202611124004  · Filed 16 Oct 2026 | ✅ Published 4 Dec 2026 · Patent Office Journal No. 49/2026 |
 | **TryOn — Adaptive Warping Method for Garment Fitting on Virtual Mannequins** | Invention Disclosure Form | — | 📝 IDF submitted |
 | **Greywater** | Invention Disclosure Form | — | ✅ IDF Accepted · fee paid, filing in process |
 | **Velaris** | Patent draft | — | 📝 Draft submitted |
