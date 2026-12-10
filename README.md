@@ -166,11 +166,11 @@ A resilience-aware pipeline that couples fuel-cell EV energy management with hyd
 
 ---
 
-### Velaris — From Inspiration to Jewellery Design &nbsp; *(Currently Building)*
+### Velaris — From Inspiration to Jewellery Design &nbsp; 
 
 > *Type it. Sketch it. Upload it. Get a jewellery design you can actually build.*
 
-📤 **Paper submitted · ICDSI 2027** (Paper ID 391)
+📤 **Paper submitted · SocPros 2027** (Paper ID 107)
 
 An AI-powered jewellery design tool that turns text, sketches or inspiration photos into professional concept renders and manufacturer-ready briefs — closing the gap between a customer's idea and a jeweller's workflow.
 
