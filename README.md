@@ -37,7 +37,7 @@ ria = {
     "interests":          ["Full-Stack Dev", "Machine Learning", "Graph ML",
                            "Generative AI", "Fairness & Causal ML", "Reinforcement Learning", "Research"],
     "stack":              ["Python", "TypeScript", "React", "FastAPI", "PyTorch", "AWS"],
-    "looking_for":        "Summer 2027 internships — SWE · ML · Data Science ",
+    "looking_for":        "Summer 2027 internships — SWE · ML · Data Science",
     "fun_fact":           "I build apps to solve problems I actually have"
 }
 ```
@@ -48,10 +48,10 @@ ria = {
 
 | | |
 |---|---|
-| 📄 **3 papers accepted** | **WYA** at EDGEI 2026 (Springer LNNS, Scopus-indexed) · **FairFaceGuard** at IMPACT 2026 (Springer ICT series) · **HydroDrive-DQN** at MARC 2027 (SRHU University, Dehradun) |
+| 📄 **3 papers accepted** | **WYA** at EDGEI 2026 (Springer LNNS, Scopus-indexed) · **FairFaceGuard** at IMPACT 2026 (Springer ICT series, presented) · **HydroDrive-DQN** at MARC 2027 (SRHU University, Dehradun) |
 | 📤 **3 papers awaiting decision** | TryOn (ComSIA 2027) · VisualGuard (SANKALP 2027) · Velaris (SOCPROS 2027) |
 | 📜 **IP** | WYA patent application published (No. 202611124004 A) · Greywater IDF accepted · TryOn IDF submitted · Velaris patent draft submitted |
-| 🚢 **Shipped** | Production AWS stack (EC2 · S3 · CloudFront · SageMaker) with CI/CD and automated tests |
+| 🚢 **Shipped** | WYA built on AWS (EC2 · S3 · CloudFront · SageMaker) with CI/CD and automated tests |
 
 ---
 
@@ -61,7 +61,7 @@ ria = {
 
 > *Ever felt like your style exists but you just can't name it?*
 
-🏆 **Paper accepted at EDGEI 2026** (camera-ready submitted) &nbsp;·&nbsp; 📜 **Patent application published** (No. 202611124004 A, 4 Dec 2026) · Manipal University Jaipur
+🏆 **Paper accepted at EDGEI 2026** (camera-ready submitted) &nbsp;·&nbsp; 📜 **Patent application published** (No. 202611124004 lpl, 4 Dec 2026) · Manipal University Jaipur
 
 **WYA** is a full-stack AI wardrobe intelligence platform. Upload garments and a two-tier pipeline (AWS SageMaker FashionCLIP + a local fabric classifier) auto-tags category, colour, fabric and pattern. A Style DNA quiz builds your aesthetic profile, then drives outfit matching, wardrobe gap analysis and sustainability scoring.
 
@@ -84,109 +84,44 @@ ria = {
 
 ---
 
-###  Luna — Conversational AI Stylist &nbsp; *(Part of WYA)*
+### Lumen — A 32-bit x86 OS from the Boot Sector Up
 
-> *Talk to your wardrobe in plain English.*
+> *No libraries underneath. Just the boot sector, the kernel and me.*
 
-A conversational frontend on top of WYA's API. A regex intent classifier routes structured queries (outfits, wardrobe search, gap analysis, style explanation) to the right WYA endpoint; open-ended fashion questions fall back to an LLM chain with your real wardrobe as context.
+An operating system written in C and x86 assembly, with a custom BIOS boot sector and a freestanding kernel. It has paging with per-task address spaces, preemptive Ring 0/3 multitasking, `fork`/`exec`, a persistent filesystem and an ELF loader. Boot-time self-tests report PASS/FAIL, and `make test` fails the build on any failure. Developed and tested under QEMU.
 
-🔗 **[View Project →](https://github.com/ria0304/luna-stylist)**
+🔗 **[View Project →](https://github.com/ria0304/Lumen)**
 
 ```
-✦ Natural-language intent classifier   ✦ LLM fallback for any fashion question
-✦ Routes to WYA's real API             ✦ React + TypeScript
-✦ Own FastAPI server (Docker, EC2)     ✦ AWS S3 + CloudFront · JWT auth shared with WYA
+✦ Custom BIOS boot sector             ✦ Paging + bitmap frame allocator
+✦ Preemptive Ring 0/3 multitasking    ✦ 25-number syscall table
+✦ ATA driver + LumenFS v2             ✦ ELF loader + text-mode GUI
 ```
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Assembly](https://img.shields.io/badge/x86%20Assembly-6E4C13?style=flat-square)
+![QEMU](https://img.shields.io/badge/QEMU-FF6600?style=flat-square&logo=qemu&logoColor=white)
 
 ---
 
-###  TryOn — Build, Compare & Perfect Outfits
+### ORVYNE — A Virtual World Built Around Your Home &nbsp; *(In Progress)*
 
-> *Screenshot a look. Wear it on a mannequin.*
+> *Upload your floor plan. Walk into it.*
 
-Turns any clothing screenshot into a transparent garment cutout (`rembg`), auto-categorises it with FashionCLIP, and fits it onto a 2D paper-doll or rigged 3D mannequin using MediaPipe BlazePose landmarks and thin-plate-spline warping. Build, save and compare full outfits, then export a magazine-style card. **69 tests at 86% coverage**, run against the real CV models.
+ORVYNE turns a real floor plan into a walkable 3D home and connects it to wardrobe, try-on, jewellery and Luna assistant workflows. A gateway coordinates independent services (BATISSE, WYA, TryOn, Velaris) behind one account. Live generation depends on those services being configured; CI is running and deployment is not yet set up.
 
-🔗 **[View Project →](https://github.com/ria0304/TryOn)** &nbsp;·&nbsp; 📤 Paper submitted · ComSIA 2027 (Paper ID 817) &nbsp;·&nbsp; 📝 IDF filed
+🔗 **[View Project →](https://github.com/ria0304/ORVYNE)**
+
+```
+✦ Floor plan → walkable 3D home       ✦ One account across services
+✦ React 19 + Three.js frontend        ✦ FastAPI gateway
+✦ Pytest · Vitest · Playwright specs  ✦ GitHub Actions CI
+```
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white)
-
----
-
-###  FairFaceGuard — Fairness Audit for Deepfake Detection &nbsp; *(Research)*
-
-> *Is the accuracy gap really about skin tone, or about the lighting that comes with it?*
-
-🏆 **Paper accepted at IMPACT 2026** · Springer Information and Communication Technology (ICT) series
-
-A research pipeline that audits a deepfake detector across skin-tone groups. Faces get illuminant-corrected ITA/Fitzpatrick labels, then matched counterfactuals (skin-only, light-only, both) with an automated manipulation check. A frozen EfficientNet-B4 baseline is interrogated three ways: adversarial GRL sweeps, linear probing, and a counterfactual causal test, with bootstrap CIs and a paired permutation test. The accepted paper presents an observational fairness audit together with an honest negative result on counterfactual skin-tone control.
-
-🔗 **[View Project →](https://github.com/ria0304/FairFaceGuard)**
-
-```
-✦ Illuminant-corrected ITA / Fitzpatrick labels   ✦ Matched counterfactuals + manipulation check
-✦ Adversarial GRL sweeps · linear probing         ✦ Bootstrap CIs · paired permutation test
-✦ Frozen EfficientNet-B4 on FaceForensics++       ✦ Negative results reported honestly
-```
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Causal ML](https://img.shields.io/badge/Causal%20ML-8957E5?style=flat-square)
-![Fairness](https://img.shields.io/badge/Fairness-2EA44F?style=flat-square)
-
----
-
-###  HydroDrive-DQN — Adaptive FCEV–Hydrogen Co-Optimization &nbsp; *(Research)*
-
-> *One framework for how a fuel-cell car spends its power and how the hydrogen network behind it is sized.*
-
-🏆 **Paper accepted at MARC 2027** · SRHU University, Dehradun · Paper ID 280 · 21–22 Jan 2027 (camera-ready submitted)
-
-A resilience-aware pipeline that couples fuel-cell EV energy management with hydrogen supply-chain planning. NSGA-II sets system-level priorities, a from-scratch NumPy DQN splits power between fuel cell and battery using live hydrogen and renewable context, a genetic algorithm sizes the supply chain, and a 10,000-scenario Monte Carlo run stress-tests demand satisfaction. Benchmarked against rule-based, thermostat, standard-DQN and MILP-style baselines across WLTP, NEDC, US06 and UDDS cycles.
-
-🔗 **[View Project →](https://github.com/ria0304/HydroDrive-DQN)**
-
-```
-✦ From-scratch NumPy Deep Q-Network       ✦ NSGA-II multi-objective priorities
-✦ Genetic-algorithm supply-chain sizing   ✦ 10,000-scenario Monte Carlo resilience test
-✦ WLTP · NEDC · US06 · UDDS drive cycles  ✦ 17 auto-generated figures · Flask dashboard
-```
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![RL](https://img.shields.io/badge/Reinforcement%20Learning-8957E5?style=flat-square)
-
----
-
-### Velaris — From Inspiration to Jewellery Design &nbsp; 
-
-> *Type it. Sketch it. Upload it. Get a jewellery design you can actually build.*
-
-📤 **Paper submitted · SocPros 2027** (Paper ID 107)
-
-An AI-powered jewellery design tool that turns text, sketches or inspiration photos into professional concept renders and manufacturer-ready briefs — closing the gap between a customer's idea and a jeweller's workflow.
-
-🔗 **[View Project →](https://github.com/ria0304/Velaris-From-Inspiration-to-Jewellery-Design)**
-
-```
-✦ Text / sketch / photo input          ✦ AI concept image generation
-✦ Structured specification sheets      ✦ Exportable PDF design briefs
-✦ Manufacturer-ready output            ✦ Planned: multi-view & cost estimation
-```
-
-**Core flow:** input (text / sketch / photo) → AI concept image → spec sheet (type, metal, stone, cut, style, setting, occasion) → PDF for jeweller quotation.
-
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![AI](https://img.shields.io/badge/Generative%20AI-FF6F00?style=flat-square&logo=openai&logoColor=white)
-![PDF](https://img.shields.io/badge/PDF%20Export-EC1C24?style=flat-square&logo=adobeacrobatreader&logoColor=white)
 
 ---
 
@@ -194,8 +129,12 @@ An AI-powered jewellery design tool that turns text, sketches or inspiration pho
 
 | Project | Description | Tech |
 |--------|-------------|------|
-| [Lumen](https://github.com/ria0304/Lumen) | 32-bit x86 OS from a raw boot sector: paging, preemptive Ring 0/3 multitasking, `fork`/`exec`, 25 syscalls, ATA driver, persistent FS, ELF loader | C · x86 ASM · NASM · QEMU |
-| [VisualGuard](https://github.com/ria0304/VisualGuard-LVLM) | Training-free, decoding-time method that reduces object hallucination in LVLMs by scoring candidate tokens against image evidence · 297 tests | PyTorch · CLIP · Grounding DINO · LLaVA-1.5 |
+| [Luna](https://github.com/ria0304/luna-stylist) | Conversational AI stylist on top of WYA's API: intent routing with an LLM fallback | React · TypeScript · FastAPI |
+| [TryOn](https://github.com/ria0304/TryOn) | Clothing screenshot to garment cutout, fitted on a 2D or 3D mannequin · 122 backend tests | React · Three.js · MediaPipe · FastAPI |
+| [FairFaceGuard](https://github.com/ria0304/FairFaceGuard) | Fairness audit of deepfake detection across skin-tone groups, with an honest negative result on counterfactual control | PyTorch · Causal ML |
+| [HydroDrive-DQN](https://github.com/ria0304/HydroDrive-DQN) | Co-optimises fuel-cell EV energy management and hydrogen supply-chain planning | NumPy · NSGA-II · Flask |
+| [Velaris](https://github.com/ria0304/Velaris-From-Inspiration-to-Jewellery-Design) | Text, sketch or photo to jewellery concept render and PDF design brief | React · Generative AI |
+| [VisualGuard](https://github.com/ria0304/VisualGuard-LVLM) | Training-free, decoding-time intervention against object hallucination in LVLMs that scores candidate tokens against image evidence; no measured gain over greedy decoding on POPE/MME so far · 324 tests passing | PyTorch · CLIP · Grounding DINO · LLaVA-1.5 |
 | [₿ Bitcoin Fraud Detection](https://github.com/ria0304/Bitcoin-Transaction-Fraud-Detection-) | GATv2 + MetaEnsemble stacker on the Elliptic dataset; beats published EvolveGCN baselines on AUC & F1 | PyTorch Geometric · XGBoost |
 | [ApexNet](https://github.com/ria0304/ApexNet) | F1 overtaking prediction — five architectures compared (CNN, GAT, LSTM, CNN+LSTM, CNN+GAT) with a leakage-checked race-level split | PyTorch · FastAPI |
 | [Sports Analytics Dashboard](https://github.com/ria0304/Sports-performance-analytics-dashboard) | Six-tab live dashboard + a Poisson match model validated walk-forward on 14,460 real matches · 160 tests | React 19 · TypeScript · Recharts |
@@ -213,20 +152,20 @@ An AI-powered jewellery design tool that turns text, sketches or inspiration pho
 
 | Paper | Venue | Status |
 |-------|-------|--------|
-| [ **WYA — From Pixels to Wardrobe:** A Deep Learning and Computer Vision Pipeline for Automated Garment Analysis](https://github.com/ria0304/WYA-Whats-Your-Aesthetic) | **EDGEI 2026** · Springer LNNS (Scopus-indexed) · Paper ID 379 · 11–12 Dec 2026 · [Website](https://edgei.org/) | ✅ Accepted · Camera-ready submitted |
-| [ **FairFaceGuard:** An Observational Fairness Audit and a Negative Result on Counterfactual Skin-Tone Control in Deepfake Detection](https://github.com/ria0304/FairFaceGuard) | **IMPACT 2026** · Springer ICT series · BIT Mesra · Paper ID 427 · 4–5 Dec 2026 · [Website](https://impact.bitmesra.ac.in/) | ✅ Accepted · Camera-ready submitted · Presentation done |
-| [ **HydroDrive-DQN:** A Deep Reinforcement Learning Framework for Co-Optimizing Fuel-Cell Electric Vehicle Energy Management and Resilient Hydrogen Supply Chains](https://github.com/ria0304/HydroDrive-DQN) | **MARC 2027** · SRHU University, Dehradun · Paper ID 280 · 21–22 Jan 2027 · [Website](https://marc2027.srhu.edu.in/) | ✅ Accepted · Camera-ready submitted |
-| [ **TryOn:** Decoupling Fast Outfit Composition from Photorealistic Garment Rendering](https://github.com/ria0304/TryOn) | **ComSIA 2027** · Springer LNNS (Scopus-indexed) · University of Delhi & Silicon University · Paper ID 817 · 5–6 Mar 2027 · [Website](https://comsia.in/) | 📤 Submitted |
-| [ **VisualGuard** — Evidence-Guided Decoding for Reducing Object Hallucination in LVLMs](https://github.com/ria0304/VisualGuard-LVLM) | **SANKALP 2027** · 21–23 Jan 2027 · [Website](https://sankalp.iiitm.ac.in/) | 📤 Submitted |
-| [ **Velaris** — From Inspiration to Jewellery Design](https://github.com/ria0304/Velaris-From-Inspiration-to-Jewellery-Design) | *SOCPROS 2027* · Paper ID 107 · 5–7 Mar 2027 · [Website](https://socpros2027.iitr.ac.in/) | 📤 Submitted |
-| [ **WYA — What's Your Aesthetic:** Journal Extension](https://github.com/ria0304/WYA-Whats-Your-Aesthetic) | *The Computer Journal*, OUP | 🚧 In progress |
-| [ **Temporal Evaluation of Graph-Based and Tabular Learning for Illicit Bitcoin Transaction Detection**](https://github.com/ria0304/Bitcoin-Transaction-Fraud-Detection-) | *The Computer Journal*, OUP | 🚧 In progress |
+| [**WYA — From Pixels to Wardrobe:** A Deep Learning and Computer Vision Pipeline for Automated Garment Analysis](https://github.com/ria0304/WYA-Whats-Your-Aesthetic) | **EDGEI 2026** · Springer LNNS (Scopus-indexed) · Paper ID 379 · 11–12 Dec 2026 · [Website](https://edgei.org/) | ✅ Accepted · Camera-ready submitted |
+| [**FairFaceGuard:** An Observational Fairness Audit and a Negative Result on Counterfactual Skin-Tone Control in Deepfake Detection](https://github.com/ria0304/FairFaceGuard) | **IMPACT 2026** · Springer ICT series · BIT Mesra · Paper ID 427 · 4–5 Dec 2026 · [Website](https://impact.bitmesra.ac.in/) | ✅ Accepted · Camera-ready submitted · Presentation done |
+| [**HydroDrive-DQN:** A Deep Reinforcement Learning Framework for Co-Optimizing Fuel-Cell Electric Vehicle Energy Management and Resilient Hydrogen Supply Chains](https://github.com/ria0304/HydroDrive-DQN) | **MARC 2027** · SRHU University, Dehradun · Paper ID 280 · 21–22 Jan 2027 · [Website](https://marc2027.srhu.edu.in/) | ✅ Accepted · Camera-ready submitted |
+| [**TryOn:** Decoupling Fast Outfit Composition from Photorealistic Garment Rendering](https://github.com/ria0304/TryOn) | **ComSIA 2027** · Springer LNNS (Scopus-indexed) · University of Delhi & Silicon University · Paper ID 817 · 5–6 Mar 2027 · [Website](https://comsia.in/) | 📤 Submitted |
+| [**VisualGuard** — Evidence-Guided Decoding for Reducing Object Hallucination in LVLMs](https://github.com/ria0304/VisualGuard-LVLM) | **SANKALP 2027** · 21–23 Jan 2027 · [Website](https://sankalp.iiitm.ac.in/) | 📤 Submitted |
+| [**Velaris** — From Inspiration to Jewellery Design](https://github.com/ria0304/Velaris-From-Inspiration-to-Jewellery-Design) | *SOCPROS 2027* · Paper ID 107 · 5–7 Mar 2027 · [Website](https://socpros2027.iitr.ac.in/) | 📤 Submitted |
+| [**WYA — What's Your Aesthetic:** Journal Extension](https://github.com/ria0304/WYA-Whats-Your-Aesthetic) | *The Computer Journal*, OUP | 🚧 In progress |
+| [**Temporal Evaluation of Graph-Based and Tabular Learning for Illicit Bitcoin Transaction Detection**](https://github.com/ria0304/Bitcoin-Transaction-Fraud-Detection-) | *The Computer Journal*, OUP | 🚧 In progress |
 
 ### 📜 Intellectual Property
 
 | Title | Type | Ref. No. | Status |
 |-------|------|----------|--------|
-| **WYA — What's Your Aesthetic: AI-Powered Personal Styling and Wardrobe Optimization** | Patent Application | 202611124004  · Filed 16 Oct 2026 | ✅ Published 4 Dec 2026 · Patent Office Journal No. 49/2026 |
+| **WYA — What's Your Aesthetic: AI-Powered Personal Styling and Wardrobe Optimization** | Patent Application | 202611124004 · Filed 16 Oct 2026 | ✅ Published 4 Dec 2026 · Patent Office Journal No. 49/2026 |
 | **TryOn — Adaptive Warping Method for Garment Fitting on Virtual Mannequins** | Invention Disclosure Form | — | 📝 IDF submitted |
 | **Greywater** | Invention Disclosure Form | — | ✅ IDF Accepted · fee paid, filing in process |
 | **Velaris** | Patent draft | — | 📝 Draft submitted |
@@ -281,7 +220,7 @@ An AI-powered jewellery design tool that turns text, sketches or inspiration pho
 
 ## 🌱 Currently
 
-- 🏆 **Three papers accepted:** WYA at EDGEI 2026, FairFaceGuard at IMPACT 2026 and HydroDrive-DQN at MARC 2027
+- 🏆 **Three papers accepted:** WYA at EDGEI 2026, FairFaceGuard at IMPACT 2026 (presented) and HydroDrive-DQN at MARC 2027
 - 📜 WYA patent application published (4 Dec 2026) · Greywater IDF accepted at Manipal University Jaipur
 - 📤 Papers awaiting decision: **TryOn**, **VisualGuard**, **Velaris**
 - 🚧 Writing up the **Bitcoin GNN** and **WYA** journal papers (*The Computer Journal*, OUP)
