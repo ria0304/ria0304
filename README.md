@@ -48,8 +48,12 @@ ria = {
 
 | | |
 |---|---|
-| 📄 **3 papers accepted** | **WYA** at EDGEI 2026 (Springer LNNS, Scopus-indexed) · **FairFaceGuard** at IMPACT 2026 (Springer ICT series) · **HydroDrive-DQN** at MARC 2027 (SRHU University, Dehradun) |
-| 📤 **3 papers awaiting decision** | TryOn (ComSIA 2027) · VisualGuard (SANKALP 2027) · Velaris (SOCPROS 2027) |
+| 📄 **3 papers accepted** | **WYA** at EDGEI 2026 (Springer LNNS, Scopus-indexed) 
+· **FairFaceGuard** at IMPACT 2026 (Springer ICT series) 
+· **HydroDrive-DQN** at MARC 2027 (SRHU University, Dehradun) |
+| 📤 **3 papers awaiting decision** | TryOn (ComSIA 2027) 
+· VisualGuard (SANKALP 2027) 
+· Velaris (SOCPROS 2027) |
 | 📜 **IP** | WYA patent application published (No. 202611124004 A) · Greywater IDF accepted · TryOn IDF submitted · Velaris patent draft submitted |
 | 🚢 **Shipped** | Production AWS stack (EC2 · S3 · CloudFront · SageMaker) with CI/CD and automated tests |
 
