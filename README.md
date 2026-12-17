@@ -221,7 +221,7 @@ ORVYNE turns a real floor plan into a walkable 3D home and connects it to wardro
 
 ## 🌱 Currently
 
-- 🏆 **Four papers accepted:** WYA at EDGEI 2026, FairFaceGuard at IMPACT 2026 (presented), HydroDrive-DQN at MARC 2027 and TryOn at ComSIA 2027
+- 🏆 **Four papers accepted:** WYA at EDGEI 2026(presented), FairFaceGuard at IMPACT 2026 (presented), HydroDrive-DQN at MARC 2027 and TryOn at ComSIA 2027
 - 📜 WYA patent application published (4 Dec 2026) · Greywater IDF accepted at Manipal University Jaipur
 - 📤 Papers awaiting decision: **VisualGuard**, **Velaris**
 - 🚧 Writing up the **Bitcoin GNN** and **WYA** journal papers (*The Computer Journal*, OUP)
