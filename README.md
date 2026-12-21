@@ -34,7 +34,7 @@ ria = {
                            "HydroDrive-DQN @ MARC 2027 (Springer)",
                            "TryOn @ ComSIA 2027 (Springer LNNS)"],
     "ip":                 ["WYA — Patent application published, 4 Dec 2026 (Manipal University Jaipur)",
-                           "Greywater patent application published (No. 202611129556 A)"],
+                           "Greywater patent application published,11 dec 2026 (Manipal University Jaipur)"],
     "interests":          ["Full-Stack Dev", "Machine Learning", "Graph ML",
                            "Generative AI", "Fairness & Causal ML", "Reinforcement Learning", "Research"],
     "stack":              ["Python", "TypeScript", "React", "FastAPI", "PyTorch", "AWS"],
@@ -169,7 +169,7 @@ ORVYNE turns a real floor plan into a walkable 3D home and connects it to wardro
 |-------|------|----------|--------|
 | **WYA — What's Your Aesthetic: AI-Powered Personal Styling and Wardrobe Optimization** | Patent Application | 202611124004 · Filed 16 Oct 2026 | ✅ Published 4 Dec 2026 · Patent Office Journal No. 49/2026 |
 | **TryOn — Adaptive Warping Method for Garment Fitting on Virtual Mannequins** | Invention Disclosure Form | — | 📝 IDF submitted |
-| **Greywater** | Invention Disclosure Form | — | ✅ IDF Accepted · fee paid, filing in process |
+| **Greywater** | Patent Application | 202611129556 •filed 30 oct 2026| ✅ Published 11 dec 2026 • Patent office Journal No. 50/2026 |
 | **Velaris** | Patent draft | — | 📝 Draft submitted |
 
 > Applicant: Manipal University Jaipur, 2026 · Co-inventor with Mitakshi Sinha on all entries; WYA also lists Dr. Jeyakrishnan Venugopal.
