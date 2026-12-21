@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6EE7B7,100:3B82F6&height=170&section=header&text=Hi%2C%20I'm%20Ria%20👋&fontSize=44&fontColor=ffffff&fontAlignY=52&animation=twinkling" />
 
   <a href="https://github.com/ria0304">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=3B82F6&center=true&vCenter=true&width=640&lines=Full-Stack+%26+ML+Engineer;Research+%7C+GNNs+%7C+Generative+AI+%7C+Computer+Vision;4+Papers+Accepted+%C2%B7+EDGEI%2C+IMPACT%2C+MARC+%26+ComSIA;Building+WYA%2C+Velaris+%26+Lumen+OS;I+build+apps+to+solve+problems+I+actually+have" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=3B82F6&center=true&vCenter=true&width=640&lines=Full-Stack+%26+ML+Engineer;Research+%7C+GNNs+%7C+Generative+AI+%7C+Computer+Vision;4+Papers+Accepted+%C2%B7+2+Patents+Published;Building+ORVYNE+%26+Lumen+OS;I+build+apps+to+solve+problems+I+actually+have" alt="Typing intro" />
   </a>
 
 ### 3rd Year CSE & Data Science @ Manipal University Jaipur
@@ -13,9 +13,8 @@
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/RIA_0304/)
 
 ![Papers Accepted](https://img.shields.io/badge/Papers_Accepted-4-2ea44f?style=flat-square)
-![Papers Submitted](https://img.shields.io/badge/Papers_Submitted-6-8957e5?style=flat-square)
-![IDF Accepted](https://img.shields.io/badge/IDF_Accepted-2-f0b429?style=flat-square)
-![IDF Submitted](https://img.shields.io/badge/IDF_Submitted-4-f0b429?style=flat-square)
+![Awaiting Decision](https://img.shields.io/badge/Awaiting_Decision-2-8957e5?style=flat-square)
+![Patents Published](https://img.shields.io/badge/Patents_Published-2-f0b429?style=flat-square)
 ![Open to](https://img.shields.io/badge/Seeking-Summer_2027_Internships-3B82F6?style=flat-square)
 
 </div>
@@ -27,18 +26,18 @@
 ```python
 ria = {
     "studying":           "CS & Data Science @ MUJ (3rd year, 2024–2028)",
-    "currently_building": [ "ORVYNE" ],
+    "currently_building": ["ORVYNE"],
     "shipped":            ["WYA", "Luna", "TryOn"],
     "accepted":           ["WYA @ EDGEI 2026 (Springer LNNS)",
                            "FairFaceGuard @ IMPACT 2026 (Springer ICT)",
                            "HydroDrive-DQN @ MARC 2027 (Springer)",
                            "TryOn @ ComSIA 2027 (Springer LNNS)"],
-    "ip":                 ["WYA — Patent application published, 4 Dec 2026 (Manipal University Jaipur)",
-                           "Greywater patent application published,11 dec 2026 (Manipal University Jaipur)"],
+    "ip":                 ["WYA: patent application published, 4 Dec 2026 (Manipal University Jaipur)",
+                           "Greywater: patent application published, 11 Dec 2026 (Manipal University Jaipur)"],
     "interests":          ["Full-Stack Dev", "Machine Learning", "Graph ML",
                            "Generative AI", "Fairness & Causal ML", "Reinforcement Learning", "Research"],
     "stack":              ["Python", "TypeScript", "React", "FastAPI", "PyTorch", "AWS"],
-    "looking_for":        "Summer 2027 internships — SWE · ML · Data Science",
+    "looking_for":        "Summer 2027 internships: SWE · ML · Data Science",
     "fun_fact":           "I build apps to solve problems I actually have"
 }
 ```
@@ -49,20 +48,20 @@ ria = {
 
 | | |
 |---|---|
-| 📄 **4 papers accepted** | **WYA** at EDGEI 2026 (Springer LNNS, Scopus-indexed) · **FairFaceGuard** at IMPACT 2026 (Springer ICT series, presented) · **HydroDrive-DQN** at MARC 2027 (Springer,Scopus indexed) · **TryOn** at ComSIA 2027 (Springer LNNS, Scopus-indexed) |
+| 📄 **4 papers accepted** | **WYA** at EDGEI 2026 (Springer LNNS, Scopus-indexed, presented) · **FairFaceGuard** at IMPACT 2026 (Springer ICT series, presented) · **HydroDrive-DQN** at MARC 2027 (Springer, Scopus-indexed) · **TryOn** at ComSIA 2027 (Springer LNNS, Scopus-indexed) |
 | 📤 **2 papers awaiting decision** | VisualGuard (SANKALP 2027) · Velaris (SOCPROS 2027) |
-| 📜 **IP** | WYA patent application published (No. 202611124004 A) · Greywater patent application published (No. 202611129556 ) · TryOn IDF submitted · Velaris patent draft submitted |
+| 📜 **IP** | WYA patent application published (No. 202611124004 A) · Greywater patent application published (No. 202611129556 A) · TryOn IDF submitted · Velaris patent draft submitted |
 | 🚢 **Shipped** | WYA built on AWS (EC2 · S3 · CloudFront · SageMaker) with CI/CD and automated tests |
 
 ---
 
 ## 🚀 Featured Projects
 
-###  WYA — What's Your Aesthetic &nbsp; *(Flagship)*
+### WYA — What's Your Aesthetic &nbsp; *(Flagship)*
 
 > *Ever felt like your style exists but you just can't name it?*
 
-🏆 **Paper accepted at EDGEI 2026** (camera-ready submitted) &nbsp;·&nbsp; 📜 **Patent application published** (No. 202611124004 A, 4 Dec 2026) · Manipal University Jaipur
+🏆 **Paper accepted and presented at EDGEI 2026** &nbsp;·&nbsp; 📜 **Patent application published** (No. 202611124004 A, 4 Dec 2026) · Manipal University Jaipur
 
 **WYA** is a full-stack AI wardrobe intelligence platform. Upload garments and a two-tier pipeline (AWS SageMaker FashionCLIP + a local fabric classifier) auto-tags category, colour, fabric and pattern. A Style DNA quiz builds your aesthetic profile, then drives outfit matching, wardrobe gap analysis and sustainability scoring.
 
@@ -137,9 +136,9 @@ ORVYNE turns a real floor plan into a walkable 3D home and connects it to wardro
 | [Velaris](https://github.com/ria0304/Velaris-From-Inspiration-to-Jewellery-Design) | Text, sketch or photo to jewellery concept render and PDF design brief | React · Generative AI |
 | [VisualGuard](https://github.com/ria0304/VisualGuard-LVLM) | Training-free, decoding-time intervention against object hallucination in LVLMs that scores candidate tokens against image evidence; no measured gain over greedy decoding on POPE/MME so far · 324 tests passing | PyTorch · CLIP · Grounding DINO · LLaVA-1.5 |
 | [₿ Bitcoin Fraud Detection](https://github.com/ria0304/Bitcoin-Transaction-Fraud-Detection-) | GATv2 + MetaEnsemble stacker on the Elliptic dataset; beats published EvolveGCN baselines on AUC & F1 | PyTorch Geometric · XGBoost |
-| [ApexNet](https://github.com/ria0304/ApexNet) | F1 overtaking prediction — five architectures compared (CNN, GAT, LSTM, CNN+LSTM, CNN+GAT) with a leakage-checked race-level split | PyTorch · FastAPI |
+| [ApexNet](https://github.com/ria0304/ApexNet) | F1 overtaking prediction: five architectures compared (CNN, GAT, LSTM, CNN+LSTM, CNN+GAT) with a leakage-checked race-level split | PyTorch · FastAPI |
 | [Sports Analytics Dashboard](https://github.com/ria0304/Sports-performance-analytics-dashboard) | Six-tab live dashboard + a Poisson match model validated walk-forward on 14,460 real matches · 160 tests | React 19 · TypeScript · Recharts |
-| [PaperPilot](https://github.com/ria0304/PaperPilot) | Questions in, handwritten A4 pages out — custom canvas renderer + hand-written PDF writer, answers streamed from Claude over SSE | JavaScript · FastAPI · Redis |
+| [PaperPilot](https://github.com/ria0304/PaperPilot) | Questions in, handwritten A4 pages out: custom canvas renderer + hand-written PDF writer, answers streamed from Claude over SSE | JavaScript · FastAPI · Redis |
 | [flowWrite](https://github.com/ria0304/flowWrite--ai-text-humanizer) | Multi-pass NLP pipeline for natural-sounding rewrites with a custom Human Likeness Score | spaCy · SBERT · Ollama |
 | [3D Mannequin Viewer](https://github.com/ria0304/3d-mannequin-garment-viewer-) | Garment photo → strap/back detection → 3D dress-form render, with an anti-hallucination confidence gate | Three.js · FastAPI |
 | [BookNest+](https://github.com/ria0304/BOOKNEST-) | Mood- and behaviour-driven book recommendations, EPUB reader, book-to-movie mode | TypeScript · React · Node.js |
@@ -153,12 +152,12 @@ ORVYNE turns a real floor plan into a walkable 3D home and connects it to wardro
 
 | Paper | Venue | Status |
 |-------|-------|--------|
-| [**WYA — From Pixels to Wardrobe:** A Deep Learning and Computer Vision Pipeline for Automated Garment Analysis](https://github.com/ria0304/WYA-Whats-Your-Aesthetic) | **EDGEI 2026** · Springer LNNS (Scopus-indexed) · Paper ID 379 · 11–12 Dec 2026 · [Website](https://edgei.org/) | ✅ Accepted · Camera-ready submitted · Presentation done  |
-| [**FairFaceGuard:** An Observational Fairness Audit and a Negative Result on Counterfactual Skin-Tone Control in Deepfake Detection](https://github.com/ria0304/FairFaceGuard) | **IMPACT 2026** · Springer ICT series · BIT Mesra · Paper ID 427 · 4–5 Dec 2026 · [Website](https://impact.bitmesra.ac.in/) | ✅ Accepted · Camera-ready submitted · Presentation done |
+| [**WYA — From Pixels to Wardrobe:** A Deep Learning and Computer Vision Pipeline for Automated Garment Analysis](https://github.com/ria0304/WYA-Whats-Your-Aesthetic) | **EDGEI 2026** · Springer LNNS (Scopus-indexed) · Paper ID 379 · 11–12 Dec 2026 · [Website](https://edgei.org/) | ✅ Accepted · Camera-ready submitted · Presented |
+| [**FairFaceGuard:** An Observational Fairness Audit and a Negative Result on Counterfactual Skin-Tone Control in Deepfake Detection](https://github.com/ria0304/FairFaceGuard) | **IMPACT 2026** · Springer ICT series · BIT Mesra · Paper ID 427 · 4–5 Dec 2026 · [Website](https://impact.bitmesra.ac.in/) | ✅ Accepted · Camera-ready submitted · Presented |
 | [**HydroDrive-DQN:** A Deep Reinforcement Learning Framework for Co-Optimizing Fuel-Cell Electric Vehicle Energy Management and Resilient Hydrogen Supply Chains](https://github.com/ria0304/HydroDrive-DQN) | **MARC 2027** · SRHU University, Dehradun · Paper ID 280 · 21–22 Jan 2027 · [Website](https://marc2027.srhu.edu.in/) | ✅ Accepted · Camera-ready submitted |
-| [**TryOn:** Decoupling Fast Outfit Composition from Photorealistic Garment Rendering](https://github.com/ria0304/TryOn) | **ComSIA 2027** · Springer LNNS (Scopus-indexed) · University of Delhi & Silicon University · Paper ID 817 · 5–6 Mar 2027 · [Website](https://comsia.in/) | ✅ Accepted · Camera-ready Submitted|
-| [**VisualGuard** — Evidence-Guided Decoding for Reducing Object Hallucination in LVLMs](https://github.com/ria0304/VisualGuard-LVLM) | **SANKALP 2027** · 9-11 April 2027 · [Website](https://sankalp.iiitm.ac.in/) | 📤 Submitted |
-| [**Velaris** — From Inspiration to Jewellery Design](https://github.com/ria0304/Velaris-From-Inspiration-to-Jewellery-Design) | *SOCPROS 2027* · Paper ID 107 · 8-10 Mar 2027 · [Website](https://socpros2027.iitr.ac.in/) | 📤 Submitted |
+| [**TryOn:** Decoupling Fast Outfit Composition from Photorealistic Garment Rendering](https://github.com/ria0304/TryOn) | **ComSIA 2027** · Springer LNNS (Scopus-indexed) · University of Delhi & Silicon University · Paper ID 817 · 5–6 Mar 2027 · [Website](https://comsia.in/) | ✅ Accepted · Camera-ready submitted |
+| [**VisualGuard:** Evidence-Guided Decoding for Reducing Object Hallucination in LVLMs](https://github.com/ria0304/VisualGuard-LVLM) | **SANKALP 2027** · 9–11 April 2027 · [Website](https://sankalp.iiitm.ac.in/) | 📤 Submitted |
+| [**Velaris:** From Inspiration to Jewellery Design](https://github.com/ria0304/Velaris-From-Inspiration-to-Jewellery-Design) | **SOCPROS 2027** · Paper ID 107 · 8–10 Mar 2027 · [Website](https://socpros2027.iitr.ac.in/) | 📤 Submitted |
 | [**WYA — What's Your Aesthetic:** Journal Extension](https://github.com/ria0304/WYA-Whats-Your-Aesthetic) | *The Computer Journal*, OUP | 🚧 In progress |
 | [**Temporal Evaluation of Graph-Based and Tabular Learning for Illicit Bitcoin Transaction Detection**](https://github.com/ria0304/Bitcoin-Transaction-Fraud-Detection-) | *The Computer Journal*, OUP | 🚧 In progress |
 
@@ -166,12 +165,12 @@ ORVYNE turns a real floor plan into a walkable 3D home and connects it to wardro
 
 | Title | Type | Ref. No. | Status |
 |-------|------|----------|--------|
-| **WYA — What's Your Aesthetic: AI-Powered Personal Styling and Wardrobe Optimization** | Patent Application | 202611124004 · Filed 16 Oct 2026 | ✅ Published 4 Dec 2026 · Patent Office Journal No. 49/2026 |
+| **WYA — What's Your Aesthetic: AI-Powered Personal Styling and Wardrobe Optimization** | Patent Application | 202611124004 A · Filed 16 Oct 2026 | ✅ Published 4 Dec 2026 · Patent Office Journal No. 49/2026 |
+| **Greywater: An Intelligent Sensor-Based System for Greywater Quality Monitoring and AI-Assisted Reuse Recommendation** | Patent Application | 202611129556 A · Filed 30 Oct 2026 | ✅ Published 11 Dec 2026 · Patent Office Journal No. 50/2026 |
 | **TryOn — Adaptive Warping Method for Garment Fitting on Virtual Mannequins** | Invention Disclosure Form | — | 📝 IDF submitted |
-| **Greywater** | Patent Application | 202611129556 •filed 30 oct 2026| ✅ Published 11 dec 2026 • Patent office Journal No. 50/2026 |
 | **Velaris** | Patent draft | — | 📝 Draft submitted |
 
-> Applicant: Manipal University Jaipur, 2026 · Co-inventor with Mitakshi Sinha on all entries; WYA also lists Dr. Jeyakrishnan Venugopal.
+> Applicant: Manipal University Jaipur, 2026 · Co-inventor with Mitakshi Sinha on all entries · WYA also lists Dr. Jeyakrishnan Venugopal · Greywater also lists Dr. Santosh Rajak and Dr. Shitanshu Jain.
 
 ---
 
@@ -221,8 +220,8 @@ ORVYNE turns a real floor plan into a walkable 3D home and connects it to wardro
 
 ## 🌱 Currently
 
-- 🏆 **Four papers accepted:** WYA at EDGEI 2026(presented), FairFaceGuard at IMPACT 2026 (presented), HydroDrive-DQN at MARC 2027 and TryOn at ComSIA 2027
-- 📜 WYA patent application published (4 Dec 2026) · Greywater IDF accepted at Manipal University Jaipur
+- 🏆 **Four papers accepted:** WYA at EDGEI 2026 (presented), FairFaceGuard at IMPACT 2026 (presented), HydroDrive-DQN at MARC 2027 and TryOn at ComSIA 2027
+- 📜 Two patent applications published: **WYA** (4 Dec 2026) and **Greywater** (11 Dec 2026)
 - 📤 Papers awaiting decision: **VisualGuard**, **Velaris**
 - 🚧 Writing up the **Bitcoin GNN** and **WYA** journal papers (*The Computer Journal*, OUP)
 - 💎 Building **ORVYNE**
