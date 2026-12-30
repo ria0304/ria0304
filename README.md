@@ -1,4 +1,4 @@
-<div align="center">
+ĺ<div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6EE7B7,100:3B82F6&height=170&section=header&text=Hi%2C%20I'm%20Ria%20👋&fontSize=44&fontColor=ffffff&fontAlignY=52&animation=twinkling" />
 
   <a href="https://github.com/ria0304">
@@ -27,7 +27,7 @@
 ria = {
     "studying":           "CS & Data Science @ MUJ (3rd year, 2024–2028)",
     "currently_building": ["ORVYNE"],
-    "shipped":            ["WYA", "Luna", "TryOn"],
+    "shipped":            ["WYA", "Luna"],
     "accepted":           ["WYA @ EDGEI 2026 (Springer LNNS)",
                            "FairFaceGuard @ IMPACT 2026 (Springer ICT)",
                            "HydroDrive-DQN @ MARC 2027 (Springer)",
@@ -50,8 +50,8 @@ ria = {
 |---|---|
 | 📄 **4 papers accepted** | **WYA** at EDGEI 2026 (Springer LNNS, Scopus-indexed, presented)<br>**FairFaceGuard** at IMPACT 2026 (Springer ICT series, presented)<br>**HydroDrive-DQN** at MARC 2027 (Springer, Scopus-indexed)<br>**TryOn** at ComSIA 2027 (Springer LNNS, Scopus-indexed) |
 | 📤 **2 papers awaiting decision** | VisualGuard (SANKALP 2027) · Velaris (SOCPROS 2027) |
-| 📜 **IP** | WYA patent application published (No. 202611124004 A)<br>Greywater patent application published (No. 202611129556 A)<br>TryOn IDF submitted<br>Velaris patent draft submitted |
-| 🚢 **Shipped** | WYA built on AWS (EC2 · S3 · CloudFront · SageMaker) with CI/CD and automated tests |
+| 📜 **IP** | WYA patent application published (No. 202611124004 A)<br>Greywater patent application published (No. 202611129556 A)<br>TryOn IDF submitted<brlVelaris patent draft submitted |
+| 🚢 **Shipped** | WYA  and Luna built on AWS (EC2 · S3 · CloudFront · SageMaker) with CI/CD and automated tests |
 
 ---
 
